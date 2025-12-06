@@ -1,0 +1,58 @@
+.cfp-form-container {
+    max-width: 600px;
+    margin: 2em auto;
+    padding: 1.5em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+.cfp-form .cfp-field {
+    margin-bottom: 1.5em;
+}
+.cfp-form label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+.cfp-form input[type="text"],
+.cfp-form input[type="email"],
+.cfp-form textarea {
+    width: 100%;
+    padding: 0.75em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+.cfp-form .required {
+    color: #e74c3c;
+}
+.cfp-form .cfp-submit-wrapper {
+    text-align: right;
+}
+.cfp-form input[type="submit"] {
+    background-color: #3498db;
+    color: #fff;
+    padding: 0.75em 1.5em;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.cfp-form input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+.cfp-success {
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+    padding: 1em;
+    margin-bottom: 1.5em;
+    border-radius: 4px;
+}
+.cfp-error {
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    padding: 1em;
+    margin-bottom: 1.5em;
+    border-radius: 4px;
+}

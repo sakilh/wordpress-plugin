@@ -1,0 +1,10 @@
+/* Add any specific styles for the admin submissions page here if needed */
+.tablenav .actions {
+    overflow: hidden;
+}
+.tablenav .alignleft {
+    float: left;
+}
+.tablenav .alignright {
+    float: right;
+}
